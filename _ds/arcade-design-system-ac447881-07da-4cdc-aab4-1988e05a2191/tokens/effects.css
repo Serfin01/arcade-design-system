@@ -1,0 +1,70 @@
+/* ============================================================
+   EFFECTS — Arcade DS
+   The signature of the brand: neon glows, a moving grid backdrop,
+   and blurred radial "light blobs". These create the gaming /
+   sci-fi atmosphere over the near-black surfaces.
+   ============================================================ */
+
+:root {
+  /* --- Neon glow shadows (box-shadow) --- */
+  --glow-orange: 0 0 20px rgba(255, 107, 53, 0.3), 0 0 40px rgba(255, 107, 53, 0.1);
+  --glow-cyan:   0 0 20px rgba(0, 217, 255, 0.3), 0 0 40px rgba(0, 217, 255, 0.1);
+  --glow-orange-sm: 0 0 12px rgba(255, 107, 53, 0.35);
+  --glow-cyan-sm:   0 0 12px rgba(0, 217, 255, 0.35);
+
+  /* --- Text glows (text-shadow) --- */
+  --text-glow-orange: 0 0 10px rgba(255, 107, 53, 0.5);
+  --text-glow-cyan:   0 0 10px rgba(0, 217, 255, 0.5);
+
+  /* --- Elevation (subtle on dark) --- */
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.4);
+
+  /* --- Motion --- */
+  --ease-out:   cubic-bezier(0.16, 1, 0.3, 1); /* @kind other */
+  --dur-fast:   150ms; /* @kind other */
+  --dur-base:   300ms; /* @kind other */
+  --dur-slow:   1000ms; /* @kind other */
+}
+
+/* ---------- Glow utility classes (match source product) ---------- */
+.glow-orange { box-shadow: var(--glow-orange); }
+.glow-cyan   { box-shadow: var(--glow-cyan); }
+.text-glow-orange { text-shadow: var(--text-glow-orange); }
+.text-glow-cyan   { text-shadow: var(--text-glow-cyan); }
+
+/* ---------- Animated grid backdrop ----------
+   Apply to a full-bleed fixed/absolute layer behind content.
+   Pair with .arcade-grid-layer for the orange-tinted lines. */
+.arcade-grid-layer {
+  background-image:
+    linear-gradient(rgba(255, 107, 53, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 107, 53, 0.1) 1px, transparent 1px);
+  background-size: 50px 50px;
+  animation: arcade-grid-move 20s linear infinite;
+}
+@keyframes arcade-grid-move {
+  0%   { transform: translateY(0); }
+  100% { transform: translateY(50px); }
+}
+
+/* ---------- Blurred radial light blobs ----------
+   Decorative atmosphere. Place absolutely; size ~24rem; the blur
+   does the work. Orange top-left, cyan bottom-right is the canon. */
+.arcade-blob {
+  border-radius: var(--radius-full);
+  filter: blur(120px);
+  pointer-events: none;
+}
+.arcade-blob--orange { background: var(--orange-primary); opacity: 0.2; }
+.arcade-blob--cyan   { background: var(--cyan-accent);   opacity: 0.1; }
+
+/* ---------- Pulsing status dot ---------- */
+@keyframes arcade-pulse {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.4; }
+}
+.arcade-pulse { animation: arcade-pulse 2s var(--ease-out) infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .arcade-grid-layer, .arcade-pulse { animation: none; }
+}

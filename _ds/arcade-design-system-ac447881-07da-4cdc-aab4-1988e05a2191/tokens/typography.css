@@ -1,0 +1,48 @@
+/* ============================================================
+   TYPOGRAPHY — Arcade DS
+   Two families:
+   - Inter  → body copy, paragraphs, UI text.
+   - Rajdhani → "techy" display font. Used for headings, level
+     numbers, and UPPERCASE_MONO labels (with underscores). It is
+     NOT a true monospace, but the source product treated it as its
+     "mono/display" voice, so we keep that role name.
+   ============================================================ */
+
+:root {
+  /* --- Families --- */
+  --font-sans:    'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Rajdhani', system-ui, sans-serif;   /* headings + numbers */
+  --font-mono:    'Rajdhani', 'SFMono-Regular', monospace; /* uppercase labels */
+
+  /* --- Weights --- */
+  --weight-regular:  400;
+  --weight-medium:   500;
+  --weight-semibold: 600;
+  --weight-bold:     700;
+
+  /* --- Type scale (px) --- */
+  --text-2xs:  11px;
+  --text-xs:   12px;   /* mono labels, badges */
+  --text-sm:   14px;   /* secondary UI, small body */
+  --text-base: 16px;   /* body */
+  --text-lg:   18px;   /* lead paragraph */
+  --text-xl:   20px;   /* card titles */
+  --text-2xl:  24px;   /* section headers */
+  --text-3xl:  30px;
+  --text-4xl:  36px;
+  --text-5xl:  48px;   /* big level numbers */
+  --text-6xl:  60px;   /* hero name */
+  --text-7xl:  72px;   /* hero name (desktop) */
+
+  /* --- Line heights --- */
+  --leading-tight:   1.1;
+  --leading-snug:    1.25;
+  --leading-normal:  1.5;
+  --leading-relaxed: 1.65;
+
+  /* --- Tracking --- */
+  --tracking-tight:  -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide:   0.08em;   /* uppercase mono labels */
+  --tracking-wider:  0.14em;
+}

@@ -1,0 +1,35 @@
+/* ============================================================
+   SPACING, RADII & LAYOUT — Arcade DS
+   4px base grid. The source bento layout used a 12-col grid with
+   16px (gap-4) gutters and generous 24-48px card padding.
+   ============================================================ */
+
+:root {
+  /* --- Spacing scale (4px base) --- */
+  --space-0:   0;
+  --space-1:   4px;
+  --space-2:   8px;
+  --space-3:   12px;
+  --space-4:   16px;   /* default bento gutter */
+  --space-5:   20px;
+  --space-6:   24px;   /* card padding (compact) */
+  --space-8:   32px;
+  --space-10:  40px;
+  --space-12:  48px;   /* card padding (hero) */
+  --space-16:  64px;
+  --space-20:  80px;
+
+  /* --- Border radii --- */
+  --radius-sm:   6px;    /* badges-ish small controls */
+  --radius-md:   8px;    /* buttons, inputs (default) */
+  --radius-lg:   10px;   /* cards */
+  --radius-xl:   16px;
+  --radius-full: 9999px; /* pills, progress tracks, status dots */
+
+  /* --- Border widths --- */
+  --border-width: 1px;
+
+  /* --- Layout --- */
+  --container-max: 1280px;  /* max-w-7xl */
+  --bento-gap:     var(--space-4);
+}

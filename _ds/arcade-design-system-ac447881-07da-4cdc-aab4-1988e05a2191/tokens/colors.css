@@ -1,0 +1,59 @@
+/* ============================================================
+   COLORS — Arcade DS
+   A dark, gaming-inspired palette: near-black surfaces lit by a
+   warm orange primary and an electric cyan accent. Neutrals are
+   Tailwind's zinc ramp (the source portfolio used zinc-400/500/600).
+   ============================================================ */
+
+:root {
+  /* --- Brand: orange (primary / energy) --- */
+  --orange-primary: #ff6b35;   /* core brand orange — CTAs, highlights, level numbers */
+  --orange-glow:    #ff8c42;   /* lighter orange — hover state, gradient end */
+  --orange-deep:    #e85420;   /* pressed / darker orange */
+
+  /* --- Brand: cyan (accent / secondary energy) --- */
+  --cyan-accent:    #00d9ff;   /* electric cyan — secondary highlights, skill meters */
+  --cyan-deep:      #00aecc;   /* pressed cyan */
+
+  /* --- Surfaces (near-black, layered) --- */
+  --bg:             #0a0a0a;   /* page background */
+  --surface-card:   #121212;   /* default card / panel */
+  --surface-raised: #1a1a1a;   /* nested / inset panel */
+  --surface-inset:  #1f1f1f;   /* input fills, filled badges, track backgrounds */
+
+  /* --- Borders --- */
+  --border:         #1f1f1f;   /* default hairline border */
+  --border-strong:  #2a2a2a;   /* slightly brighter divider */
+
+  /* --- Neutrals / text (zinc ramp) --- */
+  --white:          #ffffff;
+  --zinc-300:       #d4d4d8;
+  --zinc-400:       #a1a1aa;   /* body copy on dark */
+  --zinc-500:       #71717a;   /* secondary / mono labels */
+  --zinc-600:       #52525b;   /* tertiary, footers */
+  --zinc-700:       #3f3f46;
+  --black:          #000000;   /* text ON orange/cyan buttons */
+
+  /* --- Semantic status --- */
+  --success:        #22c55e;
+  --error:          #ef4444;
+
+  /* ---------- Semantic aliases ---------- */
+  --color-primary:           var(--orange-primary);
+  --color-primary-hover:      var(--orange-glow);
+  --color-primary-active:     var(--orange-deep);
+  --color-on-primary:         var(--black);
+  --color-accent:            var(--cyan-accent);
+  --color-accent-hover:       var(--cyan-deep);
+  --color-on-accent:          var(--black);
+
+  --text-strong:    var(--white);
+  --text-body:      var(--zinc-400);
+  --text-muted:     var(--zinc-500);
+  --text-faint:     var(--zinc-600);
+
+  --surface-page:   var(--bg);
+  --surface-1:      var(--surface-card);
+  --surface-2:      var(--surface-raised);
+  --surface-3:      var(--surface-inset);
+}

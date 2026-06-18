@@ -1,0 +1,12 @@
+/* ============================================================
+   FONTS — Arcade DS
+   ADAPTADO PARA IMPORT LOCAL: en el proyecto original estas dos
+   familias venían self-hosted como 14 subsets woff2 bajo
+   tokens/fonts/. Aquí se cargan desde Google Fonts (mismas familias
+   y pesos: Inter 400/500/600/700, Rajdhani 400/500/600/700), lo cual
+   es coherente porque la página ya carga React/Babel desde CDN.
+   Para volver a self-hosted, restaura los @font-face que apuntan a
+   tokens/fonts/*.woff2 y descarga esos archivos del proyecto Design.
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@400;500;600;700&display=swap');

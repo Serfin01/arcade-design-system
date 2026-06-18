@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="SL">
+<defs>
+<filter id="g" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3" result="b"></feGaussianBlur><feMerge><feMergeNode in="b"></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge></filter></defs>
+<path d="M64.0,8.0 L112.5,36.0 L112.5,92.0 L64.0,120.0 L15.5,92.0 L15.5,36.0 Z" fill="#121212" stroke="#1f1f1f" stroke-width="1"></path>
+<path d="M64.0,18.0 L103.8,41.0 L103.8,87.0 L64.0,110.0 L24.2,87.0 L24.2,41.0 Z" fill="none" stroke="#1f1f1f" stroke-width="1"></path>
+<g filter="url(#g)"><path d="M64.0,8.0 L112.5,36.0 L112.5,92.0 L64.0,120.0 L15.5,92.0 L15.5,36.0 Z" fill="none" stroke="#ff6b35" stroke-width="3" stroke-linejoin="round"></path></g>
+<text x="64" y="84" font-family="Rajdhani,sans-serif" font-weight="700" font-size="56" letter-spacing="1" text-anchor="middle"><tspan fill="#ff6b35">S</tspan><tspan fill="#ffffff">L</tspan></text>
+</svg>

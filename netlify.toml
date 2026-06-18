@@ -1,0 +1,5 @@
+# Despliegue estático del Arcade Design System.
+# La carpeta entera es el sitio (index.html + ds-base.js + _ds/ + dsdoc/ + assets/).
+[build]
+  publish = "."
+  command = ""
